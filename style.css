@@ -48,10 +48,13 @@ input {
     border-radius: 7px;
     font-size: 15px;
     outline: none;
+    transition: 0.2s ease;
 }
 
 input:focus {
-    border-color: #2563eb;
+    /* border-color: #2563eb; */
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 /* Add Button */
@@ -92,6 +95,7 @@ form button:hover {
     background-color: #EFF6FF;
     border: 1px solid #DBEAFE;
     border-radius: 10px;
+    transition: 0.2s ease;
 }
 
 /* Task Text */
@@ -171,15 +175,12 @@ button {
     transition: 0.2s;
 }
 
-/* Better input appearance */
-input:focus {
-    border-color: #2563eb;
-    box-shadow: 0 0 4px rgba(37, 99, 235, 0.2);
-}
+
 
 /* Task hover effect */
 #list li:hover {
     background-color: #f1f5f9;
+    transform: translateY(-2px);
 }
 
 /* Better heading */
