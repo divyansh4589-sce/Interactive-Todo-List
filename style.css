@@ -9,7 +9,7 @@
 /* Body */
 body {
     font-family: Arial, sans-serif;
-    background-color: white;
+    background-color: #0F172A;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -19,12 +19,12 @@ body {
 
 /* Main Container */
 .container {
-    background-color:blue;
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 550px;
     padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
 }
 
 /* Heading */
