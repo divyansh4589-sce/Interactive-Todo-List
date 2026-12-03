@@ -1,0 +1,188 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+/* Form */
+form {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input */
+input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+/* Add Button */
+form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Remaining Task Counter */
+#count {
+    color: #64748b;
+    margin: 22px 0;
+    font-size: 14px;
+}
+
+/* Task List */
+#list {
+    list-style: none;
+}
+
+/* Individual Task */
+#list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px;
+    margin-bottom: 10px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+/* Task Text */
+#list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #334155;
+}
+
+/* Completed Task */
+#list li.done span {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* Task Buttons */
+#list li button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .container {
+        padding: 22px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form button {
+        padding: 12px;
+    }
+}
+
+/* Task Filters */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filters button {
+    padding: 8px 15px;
+    border: 1px solid #d1d5db;
+    background-color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Clear Completed Button */
+#clearBtn {
+    padding: 9px 15px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+#clearBtn:hover {
+    background-color: #dc2626;
+}
+
+/* Smooth button effects */
+button {
+    transition: 0.2s;
+}
+
+/* Better input appearance */
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+/* Task hover effect */
+#list li:hover {
+    background-color: #f1f5f9;
+}
+
+/* Better heading */
+h1 {
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
